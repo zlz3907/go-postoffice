@@ -27,6 +27,10 @@
 # Ignoring any file or directory starting with . e.g. .env
 .*
 !.gitignore
+!.github/
+!.github/workflows/
+!.github/workflows/*.yml
+!.github/workflows/*.yaml
 
 # IDE specific files
 .vscode/

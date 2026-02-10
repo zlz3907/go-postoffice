@@ -68,8 +68,8 @@ func runClient(clientID string, targetID string, done chan struct{}) {
 	}()
 
 	// 发送测试消息
-	message := fmt.Sprintf(`{"to":"%s","content":"Message from %s","timestamp":"%s"}`, 
-		targetID, 
+	message := fmt.Sprintf(`{"to":"%s","content":"Message from %s","timestamp":"%s"}`,
+		targetID,
 		clientID,
 		time.Now().Format(time.RFC3339))
 
