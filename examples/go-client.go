@@ -3,8 +3,8 @@ package main
 import (
 	"encoding/json"
 	"log"
-	"net/url"
 	"net/http"
+	"net/url"
 	"os"
 	"os/signal"
 	"time"
